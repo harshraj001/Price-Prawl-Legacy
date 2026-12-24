@@ -1,5 +1,7 @@
 # PricePrawl
 
+> **This is the old PHP version.** Price-Prawl was rebuilt from scratch and lives at [harshraj001/Price-Prawl](https://github.com/harshraj001/Price-Prawl). Try it at [priceprawl.project67.qzz.io](https://priceprawl.project67.qzz.io). This repository stays here for reference.
+
 ## Smart Price Tracking Across Multiple E-Commerce Platforms
 
 ![PricePrawl Banner](./banner.jpeg)
